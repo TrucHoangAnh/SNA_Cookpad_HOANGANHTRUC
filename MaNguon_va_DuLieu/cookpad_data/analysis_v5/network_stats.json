@@ -1,0 +1,27 @@
+{
+  "nodes": 652,
+  "edges": 5697,
+  "density": 0.02684,
+  "connected_components": 1,
+  "giant_component_nodes": 652,
+  "avg_degree": 17.48,
+  "max_degree": 322,
+  "median_degree": 7.5,
+  "avg_clustering": 0.6506,
+  "transitivity": 0.1497,
+  "diameter_giant_hops": 5,
+  "avg_path_length_giant_hops": 2.263,
+  "degree_assortativity": -0.51,
+  "louvain_communities": 10,
+  "louvain_modularity": 0.3838,
+  "largest_community_sizes": [
+    162,
+    104,
+    85,
+    80,
+    68,
+    56,
+    43,
+    41
+  ]
+}

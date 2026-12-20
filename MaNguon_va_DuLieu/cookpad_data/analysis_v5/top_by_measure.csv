@@ -1,0 +1,141 @@
+﻿measure,rank,ingredient,value
+degree,1,muối,322
+degree,2,đường,309
+degree,3,tiêu,291
+degree,4,tỏi,279
+degree,5,nước mắm,268
+degree,6,hạt nêm,249
+degree,7,hành lá,241
+degree,8,dầu ăn,222
+degree,9,hành tím,202
+degree,10,cà rốt,188
+degree,11,hành tây,181
+degree,12,bột ngọt,180
+degree,13,nước,158
+degree,14,ớt,154
+degree,15,nước tương,149
+degree,16,cà chua,148
+degree,17,gừng,148
+degree,18,dầu hào,138
+degree,19,sả,136
+degree,20,trứng gà,118
+strength,1,nước mắm,26.7865
+strength,2,đường,25.9586
+strength,3,tỏi,25.6127
+strength,4,hạt nêm,25.3387
+strength,5,muối,24.8459
+strength,6,tiêu,24.688
+strength,7,cà rốt,24.2268
+strength,8,sả,24.0436
+strength,9,hành tím,23.7391
+strength,10,cà chua,23.0667
+strength,11,hành tây,22.2279
+strength,12,gừng,22.0914
+strength,13,bột ngọt,21.2132
+strength,14,hành lá,21.1637
+strength,15,dầu ăn,19.7586
+strength,16,ớt,19.0346
+strength,17,nước tương,18.9155
+strength,18,bún,18.6096
+strength,19,dầu hào,18.3582
+strength,20,trứng gà,17.1314
+closeness,1,giá,0.103026
+closeness,2,củ cải trắng,0.101454
+closeness,3,xà lách,0.100201
+closeness,4,sả,0.0999
+closeness,5,bún,0.099687
+closeness,6,rau thơm,0.098756
+closeness,7,nước cốt me,0.096468
+closeness,8,thơm,0.096314
+closeness,9,nước mắm,0.096258
+closeness,10,xương gà,0.096182
+closeness,11,ngò gai,0.095988
+closeness,12,dầu hào,0.095906
+closeness,13,nước tương,0.095811
+closeness,14,chả chay,0.09578
+closeness,15,hủ tiếu,0.095712
+closeness,16,dầu điều,0.095534
+closeness,17,ớt,0.095268
+closeness,18,hành tím,0.095126
+closeness,19,nấm kim châm,0.095011
+closeness,20,củ sắn,0.094948
+betweenness,1,đường,0.056793
+betweenness,2,cà rốt,0.054264
+betweenness,3,gừng,0.049675
+betweenness,4,hạt nêm,0.04596
+betweenness,5,sả,0.045213
+betweenness,6,cà chua,0.04346
+betweenness,7,giá,0.042661
+betweenness,8,hành tây,0.041938
+betweenness,9,bột ngọt,0.040496
+betweenness,10,bún,0.040425
+betweenness,11,muối,0.038738
+betweenness,12,củ cải trắng,0.037509
+betweenness,13,hành lá,0.036479
+betweenness,14,sữa tươi,0.035642
+betweenness,15,nước tương,0.035581
+betweenness,16,xà lách,0.035463
+betweenness,17,tỏi,0.034248
+betweenness,18,tiêu,0.034021
+betweenness,19,dầu hào,0.032371
+betweenness,20,nước mắm,0.031625
+eigenvector,1,nước mắm,0.17666
+eigenvector,2,sả,0.175006
+eigenvector,3,hành tím,0.160276
+eigenvector,4,hạt nêm,0.157581
+eigenvector,5,bột ngọt,0.152088
+eigenvector,6,bún,0.150189
+eigenvector,7,ớt,0.149397
+eigenvector,8,đường,0.148634
+eigenvector,9,tỏi,0.146714
+eigenvector,10,giá,0.145546
+eigenvector,11,tiêu,0.144136
+eigenvector,12,dầu hào,0.135632
+eigenvector,13,cà chua,0.133096
+eigenvector,14,xà lách,0.130312
+eigenvector,15,gừng,0.124626
+eigenvector,16,nước tương,0.121292
+eigenvector,17,hành tây,0.118367
+eigenvector,18,cà rốt,0.118206
+eigenvector,19,dầu ăn,0.117575
+eigenvector,20,tương ớt,0.115164
+pagerank,1,đường,0.016548
+pagerank,2,muối,0.015717
+pagerank,3,tỏi,0.014729
+pagerank,4,nước mắm,0.014001
+pagerank,5,tiêu,0.013932
+pagerank,6,hạt nêm,0.013604
+pagerank,7,hành lá,0.013489
+pagerank,8,cà rốt,0.012944
+pagerank,9,hành tím,0.012127
+pagerank,10,hành tây,0.011755
+pagerank,11,cà chua,0.011683
+pagerank,12,gừng,0.011551
+pagerank,13,sả,0.011458
+pagerank,14,bột ngọt,0.010871
+pagerank,15,dầu ăn,0.010679
+pagerank,16,trứng gà,0.009512
+pagerank,17,nước tương,0.009403
+pagerank,18,ớt,0.009326
+pagerank,19,dầu hào,0.008931
+pagerank,20,nước,0.008666
+clustering,1,óc chó,0.886841
+clustering,2,hạnh nhân,0.851523
+clustering,3,nước sôi để nguội,0.746569
+clustering,4,bánh hỏi,0.515394
+clustering,5,huyết heo,0.485964
+clustering,6,rau mùng tơi,0.451377
+clustering,7,đường mía thô,0.393292
+clustering,8,bột báng,0.374967
+clustering,9,bột gừng,0.349639
+clustering,10,chuối,0.336451
+clustering,11,răm,0.311213
+clustering,12,phô mai,0.299698
+clustering,13,bột sắn dây,0.295071
+clustering,14,muối biển,0.285809
+clustering,15,mỳ chính,0.282422
+clustering,16,hến,0.275869
+clustering,17,nấm linh chi,0.275714
+clustering,18,hạt sen khô,0.275422
+clustering,19,sốt mè rang,0.272782
+clustering,20,đường bột,0.26869

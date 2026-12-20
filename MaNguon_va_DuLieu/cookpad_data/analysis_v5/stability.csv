@@ -1,0 +1,8 @@
+﻿measure,spearman_tren_node_chung,giao_top20,jaccard_top20
+degree,0.9195,20,1.0
+strength,0.8827,20,1.0
+closeness,0.8104,9,0.29
+betweenness,0.7813,18,0.818
+eigenvector,0.8862,19,0.905
+pagerank,0.8786,19,0.905
+clustering,0.3258,7,0.212
