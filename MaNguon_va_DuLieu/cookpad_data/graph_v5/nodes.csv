@@ -1,0 +1,653 @@
+﻿Id,Label,recipes,is_staple
+bacon,bacon,5,0
+baking powder,baking powder,6,0
+baking soda,baking soda,8,0
+bia,bia,8,0
+boa rô,boa rô,29,0
+boaro,boaro,8,0
+butter,butter,9,0
+bánh canh,bánh canh,8,0
+bánh hỏi,bánh hỏi,6,0
+bánh mì,bánh mì,34,0
+bánh phở,bánh phở,21,0
+bánh tráng,bánh tráng,37,0
+bánh tráng cuốn,bánh tráng cuốn,6,0
+bánh tráng nướng,bánh tráng nướng,7,0
+bánh đa,bánh đa,6,0
+bí ngòi,bí ngòi,11,0
+bí ngô,bí ngô,5,0
+bí xanh,bí xanh,20,0
+bí đao,bí đao,10,0
+bí đỏ,bí đỏ,59,0
+bò,bò,10,0
+bò viên,bò viên,16,0
+bông cải trắng,bông cải trắng,9,0
+bông cải xanh,bông cải xanh,36,0
+bông súng,bông súng,6,0
+bún,bún,134,0
+bún gạo,bún gạo,5,0
+bún sợi,bún sợi,5,0
+bún tàu,bún tàu,17,0
+bơ,bơ,63,0
+bơ lạt,bơ lạt,83,0
+bơ mặn,bơ mặn,7,0
+bơ nhạt,bơ nhạt,11,0
+bơ thực vật,bơ thực vật,11,0
+bơ tường an,bơ tường an,5,0
+bơ đậu phộng,bơ đậu phộng,14,0
+bạc hà,bạc hà,20,0
+bạch tuộc,bạch tuộc,5,0
+bầu,bầu,20,0
+bắp,bắp,17,0
+bắp bò,bắp bò,10,0
+bắp chuối,bắp chuối,8,0
+bắp chuối bào,bắp chuối bào,14,0
+bắp cải,bắp cải,44,0
+bắp cải thảo,bắp cải thảo,11,0
+bắp cải trắng,bắp cải trắng,7,0
+bắp cải tím,bắp cải tím,10,0
+bắp hạt,bắp hạt,10,0
+bắp mỹ,bắp mỹ,24,0
+bắp vàng,bắp vàng,5,0
+bộ lòng gà,bộ lòng gà,16,0
+bộ óc heo,bộ óc heo,7,0
+bột báng,bột báng,10,0
+bột bánh mì,bột bánh mì,7,0
+bột bắp,bột bắp,72,0
+bột cacao,bột cacao,8,0
+bột canh,bột canh,44,0
+bột chiên giòn,bột chiên giòn,79,0
+bột chiên xù,bột chiên xù,26,0
+bột cà ri,bột cà ri,16,0
+bột gà,bột gà,8,0
+bột gạo,bột gạo,27,0
+bột gừng,bột gừng,6,0
+bột hành,bột hành,34,0
+bột khoai tây,bột khoai tây,8,0
+bột matcha,bột matcha,5,0
+bột mì,bột mì,83,0
+bột mì số 13,bột mì số 13,5,0
+bột mì số 8,bột mì số 8,5,0
+bột mì đa dụng,bột mì đa dụng,32,0
+bột mỳ,bột mỳ,5,0
+bột nghệ,bột nghệ,75,0
+bột ngô,bột ngô,20,0
+bột ngũ vị hương,bột ngũ vị hương,14,0
+bột ngọt,bột ngọt,424,1
+bột nêm,bột nêm,107,0
+bột nêm gà,bột nêm gà,9,0
+bột năng,bột năng,121,0
+bột nếp,bột nếp,19,0
+bột nở,bột nở,25,0
+bột quế,bột quế,9,0
+bột rau câu dẻo,bột rau câu dẻo,7,0
+bột sắn dây,bột sắn dây,5,0
+bột trà xanh,bột trà xanh,5,0
+bột tẩm khô chiên giòn,bột tẩm khô chiên giòn,5,0
+bột tỏi,bột tỏi,57,0
+bột ớt,bột ớt,32,0
+bột ớt hàn quốc,bột ớt hàn quốc,9,0
+bột ớt paprika,bột ớt paprika,6,0
+cam vàng,cam vàng,7,0
+carrot,carrot,17,0
+chanh,chanh,157,0
+chanh tươi,chanh tươi,8,0
+chao,chao,17,0
+cheese,cheese,5,0
+chim cút,chim cút,19,0
+chuối,chuối,8,0
+chuối chín,chuối chín,9,0
+chuối xanh,chuối xanh,10,0
+chà bông,chà bông,8,0
+chân gà,chân gà,17,0
+chả chay,chả chay,23,0
+chả chiên,chả chiên,5,0
+chả cá,chả cá,21,0
+chả cá chiên,chả cá chiên,5,0
+chả cá thác lác,chả cá thác lác,13,0
+chả giò,chả giò,6,0
+chả lụa,chả lụa,23,0
+chả lụa chay,chả lụa chay,6,0
+chảo inox,chảo inox,7,0
+con dầu ăn,con dầu ăn,5,0
+cream cheese,cream cheese,9,0
+cua,cua,19,0
+cua đồng,cua đồng,10,0
+cà chua,cà chua,336,0
+cà chua beef,cà chua beef,7,0
+cà chua bi,cà chua bi,22,0
+cà chua chín,cà chua chín,7,0
+cà chua chín đỏ,cà chua chín đỏ,7,0
+cà rốt,cà rốt,421,0
+cà rốt bào sợi,cà rốt bào sợi,9,0
+cà tím,cà tím,32,0
+cá,cá,15,0
+cá basa,cá basa,12,0
+cá bông lau,cá bông lau,7,0
+cá chim,cá chim,12,0
+cá diêu hồng,cá diêu hồng,11,0
+cá hồi,cá hồi,29,0
+cá lóc,cá lóc,12,0
+cá ngừ,cá ngừ,16,0
+cá nục,cá nục,14,0
+cá rô,cá rô,9,0
+cá rô phi,cá rô phi,7,0
+cá rô đồng,cá rô đồng,6,0
+cá thu,cá thu,17,0
+cá thác lác,cá thác lác,6,0
+cá trắm,cá trắm,10,0
+cá viên,cá viên,7,0
+cá điêu hồng,cá điêu hồng,10,0
+cánh gà,cánh gà,32,0
+cơm,cơm,28,0
+cơm nguội,cơm nguội,32,0
+cơm nóng,cơm nóng,6,0
+cơm trắng,cơm trắng,14,0
+cải,cải,5,0
+cải bó xôi,cải bó xôi,8,0
+cải bẹ xanh,cải bẹ xanh,10,0
+cải chua,cải chua,10,0
+cải ngọt,cải ngọt,15,0
+cải thìa,cải thìa,20,0
+cải thảo,cải thảo,29,0
+cải xanh,cải xanh,7,0
+cần tây,cần tây,29,0
+cật heo,cật heo,13,0
+cốt chanh,cốt chanh,6,0
+cốt dừa,cốt dừa,14,0
+cốt me,cốt me,8,0
+cồi sò điệp,cồi sò điệp,7,0
+củ cà rốt,củ cà rốt,5,0
+củ cải,củ cải,11,0
+củ cải muối,củ cải muối,8,0
+củ cải trắng,củ cải trắng,67,0
+củ cải đỏ,củ cải đỏ,6,0
+củ dền,củ dền,14,0
+củ hành,củ hành,9,0
+củ hành tím,củ hành tím,8,0
+củ nén,củ nén,18,0
+củ sen,củ sen,9,0
+củ sắn,củ sắn,13,0
+củ đậu,củ đậu,5,0
+da heo,da heo,11,0
+diếp cá,diếp cá,10,0
+dâu tây,dâu tây,10,0
+dưa chua,dưa chua,14,0
+dưa cải chua,dưa cải chua,19,0
+dưa hấu,dưa hấu,9,0
+dưa leo,dưa leo,159,0
+dưa muối,dưa muối,8,0
+dấm,dấm,50,0
+dấm bỗng,dấm bỗng,6,0
+dấm gạo,dấm gạo,7,0
+dấm táo,dấm táo,13,0
+dầu,dầu,11,0
+dầu hào,dầu hào,293,0
+dầu hào chay,dầu hào chay,14,0
+dầu màu điều,dầu màu điều,36,0
+dầu mè,dầu mè,133,0
+dầu oliu,dầu oliu,21,0
+dầu olive,dầu olive,38,0
+dầu thực vật,dầu thực vật,7,0
+dầu vừng,dầu vừng,5,0
+dầu ô liu,dầu ô liu,14,0
+dầu ăn,dầu ăn,675,1
+dầu điều,dầu điều,25,0
+dứa,dứa,40,0
+dừa,dừa,11,0
+dừa sợi,dừa sợi,5,0
+dừa tươi,dừa tươi,10,0
+dừa xiêm,dừa xiêm,20,0
+gan gà,gan gà,8,0
+gan heo,gan heo,24,0
+ghẹ,ghẹ,10,0
+gia vị cơ bản,gia vị cơ bản,28,0
+giá,giá,88,0
+giá sống,giá sống,13,0
+giá đỗ,giá đỗ,39,0
+giò heo,giò heo,6,0
+giò lụa,giò lụa,11,0
+giò sống,giò sống,38,0
+giấm,giấm,61,0
+giấm gạo,giấm gạo,13,0
+giấm ăn,giấm ăn,7,0
+gà,gà,45,0
+gà ta,gà ta,20,0
+gân bò,gân bò,8,0
+gạo,gạo,77,0
+gạo nếp,gạo nếp,26,0
+gạo trắng,gạo trắng,6,0
+gạo tẻ,gạo tẻ,17,0
+gốc hành lá,gốc hành lá,7,0
+gừng,gừng,345,0
+gừng cắt sợi,gừng cắt sợi,11,0
+gừng tươi,gừng tươi,7,0
+heo quay,heo quay,5,0
+hoa chuối,hoa chuối,6,0
+hoa hồi,hoa hồi,16,0
+huyết heo,huyết heo,6,0
+hành,hành,137,0
+hành baro,hành baro,12,0
+hành boa rô,hành boa rô,7,0
+hành củ,hành củ,26,0
+hành khô,hành khô,151,0
+hành lá,hành lá,777,0
+hành ngò,hành ngò,94,0
+hành phi,hành phi,84,0
+hành tây,hành tây,398,0
+hành tím,hành tím,501,0
+hành tím khô,hành tím khô,8,0
+hành tăm,hành tăm,6,0
+hành tươi,hành tươi,8,0
+hành tỏi,hành tỏi,52,0
+hàu sữa,hàu sữa,6,0
+húng lũi,húng lũi,5,0
+húng lủi,húng lủi,11,0
+húng quế,húng quế,28,0
+hạnh nhân,hạnh nhân,5,0
+hạt chia,hạt chia,9,0
+hạt ngò,hạt ngò,6,0
+hạt nêm,hạt nêm,633,1
+hạt nêm chay,hạt nêm chay,68,0
+hạt nêm gà,hạt nêm gà,5,0
+hạt sen,hạt sen,20,0
+hạt sen khô,hạt sen khô,5,0
+hạt sen tươi,hạt sen tươi,16,0
+hạt é,hạt é,6,0
+hạt điều,hạt điều,12,0
+hạt điều rang,hạt điều rang,6,0
+hắc xì dầu,hắc xì dầu,24,0
+hẹ,hẹ,34,0
+hẹ lá,hẹ lá,7,0
+hến,hến,8,0
+hủ tiếu,hủ tiếu,13,0
+kem tươi,kem tươi,9,0
+khoai lang,khoai lang,31,0
+khoai môn,khoai môn,14,0
+khoai sọ,khoai sọ,6,0
+khoai tây,khoai tây,87,0
+khoai tây bi,khoai tây bi,7,0
+khế,khế,7,0
+khổ qua,khổ qua,44,0
+kim chi,kim chi,20,0
+kinh giới,kinh giới,8,0
+kỷ tử,kỷ tử,27,0
+lá chanh,lá chanh,40,0
+lá chuối,lá chuối,13,0
+lá dứa,lá dứa,29,0
+lá giang,lá giang,7,0
+lá hẹ,lá hẹ,10,0
+lá lốt,lá lốt,48,0
+lá nguyệt quế,lá nguyệt quế,6,0
+lá ngò gai,lá ngò gai,6,0
+lá quế,lá quế,6,0
+lá rong biển,lá rong biển,13,0
+lá tía tô,lá tía tô,11,0
+lá xà lách,lá xà lách,8,0
+lê,lê,13,0
+lòng trắng trứng,lòng trắng trứng,13,0
+lòng đỏ trứng,lòng đỏ trứng,24,0
+lòng đỏ trứng gà,lòng đỏ trứng gà,22,0
+lươn,lươn,12,0
+lạc rang,lạc rang,13,0
+lạp xưởng,lạp xưởng,11,0
+mayonaise,mayonaise,7,0
+mayonnaise,mayonnaise,21,0
+me,me,26,0
+me chín,me chín,6,0
+men,men,5,0
+men nở,men nở,21,0
+mirin,mirin,22,0
+miến,miến,31,0
+miến dong,miến dong,15,0
+muối,muối,991,1
+muối biển,muối biển,17,0
+muối hồng,muối hồng,56,0
+muối nở,muối nở,5,0
+muối tiêu,muối tiêu,18,0
+muối tôm,muối tôm,7,0
+muối ăn,muối ăn,9,0
+màu dầu điều,màu dầu điều,15,0
+màu điều,màu điều,5,0
+má đùi gà,má đùi gà,8,0
+mè,mè,11,0
+mè rang,mè rang,36,0
+mè trắng,mè trắng,21,0
+mì,mì,9,0
+mì lá tươi,mì lá tươi,9,0
+mì quảng,mì quảng,14,0
+mì trứng,mì trứng,12,0
+mì udon,mì udon,5,0
+mì ý,mì ý,12,0
+mù tạt vàng,mù tạt vàng,5,0
+mùi,mùi,7,0
+mùi ta,mùi ta,11,0
+mùi tàu,mùi tàu,24,0
+măng,măng,6,0
+măng chua,măng chua,6,0
+măng củ tươi,măng củ tươi,5,0
+măng khô,măng khô,6,0
+măng tây,măng tây,13,0
+măng tươi,măng tươi,12,0
+mướp,mướp,25,0
+mướp hương,mướp hương,13,0
+mật mía,mật mía,14,0
+mật ong,mật ong,100,0
+mắm ngon,mắm ngon,10,0
+mắm nêm,mắm nêm,9,0
+mắm ruốc,mắm ruốc,12,0
+mắm ruốc huế,mắm ruốc huế,13,0
+mắm tôm,mắm tôm,14,0
+mọc,mọc,7,0
+mồng tơi,mồng tơi,5,0
+mộc nhĩ,mộc nhĩ,34,0
+mỡ,mỡ,16,0
+mỡ gà,mỡ gà,7,0
+mỡ heo,mỡ heo,22,0
+mỡ hành,mỡ hành,6,0
+mỡ nước,mỡ nước,19,0
+mực,mực,34,0
+mực lá,mực lá,7,0
+mực tươi,mực tươi,8,0
+mực ống,mực ống,12,0
+mỳ chính,mỳ chính,9,0
+mỳ ý,mỳ ý,7,0
+ngan,ngan,7,0
+ngao,ngao,11,0
+nghêu,nghêu,16,0
+nghệ,nghệ,17,0
+nghệ tươi,nghệ tươi,24,0
+ngò,ngò,194,0
+ngò gai,ngò gai,54,0
+ngô ngọt,ngô ngọt,8,0
+ngũ vị hương,ngũ vị hương,43,0
+ngỗ,ngỗ,6,0
+nui,nui,9,0
+nước,nước,472,1
+nước chanh,nước chanh,7,0
+nước cốt chanh,nước cốt chanh,55,0
+nước cốt dừa,nước cốt dừa,82,0
+nước cốt me,nước cốt me,9,0
+nước cốt tắc,nước cốt tắc,6,0
+nước dùng gà,nước dùng gà,11,0
+nước dừa,nước dừa,22,0
+nước dừa tươi,nước dừa tươi,24,0
+nước dừa xiêm,nước dừa xiêm,9,0
+nước hàng,nước hàng,14,0
+nước hầm xương,nước hầm xương,13,0
+nước luộc gà,nước luộc gà,8,0
+nước lá dứa,nước lá dứa,5,0
+nước lạnh,nước lạnh,5,0
+nước màu,nước màu,23,0
+nước màu dừa,nước màu dừa,9,0
+nước mắm,nước mắm,748,0
+nước mắm chay,nước mắm chay,68,0
+nước mắm chua ngọt,nước mắm chua ngọt,18,0
+nước mắm ngon,nước mắm ngon,27,0
+nước mắm tỏi ớt,nước mắm tỏi ớt,29,0
+nước nóng,nước nóng,9,0
+nước sôi,nước sôi,29,0
+nước sôi để nguội,nước sôi để nguội,9,0
+nước tương,nước tương,340,0
+nước tương nhật,nước tương nhật,8,0
+nước đun sôi để nguội,nước đun sôi để nguội,6,0
+nước đá lạnh,nước đá lạnh,6,0
+nước ấm,nước ấm,15,0
+nạm bò,nạm bò,7,0
+nấm,nấm,26,0
+nấm bào ngư,nấm bào ngư,34,0
+nấm bào ngư xám,nấm bào ngư xám,5,0
+nấm hương,nấm hương,45,0
+nấm hương khô,nấm hương khô,18,0
+nấm hương tươi,nấm hương tươi,16,0
+nấm hải sản,nấm hải sản,10,0
+nấm kim châm,nấm kim châm,56,0
+nấm linh chi,nấm linh chi,6,0
+nấm linh chi nâu,nấm linh chi nâu,8,0
+nấm lộc nhung khô,nấm lộc nhung khô,6,0
+nấm mèo,nấm mèo,47,0
+nấm mèo khô,nấm mèo khô,9,0
+nấm mỡ,nấm mỡ,24,0
+nấm rơm,nấm rơm,70,0
+nấm rơm tươi,nấm rơm tươi,10,0
+nấm tuyết,nấm tuyết,7,0
+nấm tươi,nấm tươi,10,0
+nấm đông cô,nấm đông cô,24,0
+nấm đông cô khô,nấm đông cô khô,6,0
+nấm đông cô tươi,nấm đông cô tươi,12,0
+nấm đùi gà,nấm đùi gà,58,0
+nếp,nếp,14,0
+pate,pate,8,0
+phomai mozarella,phomai mozarella,5,0
+phô mai,phô mai,11,0
+phô mai cheddar,phô mai cheddar,5,0
+phô mai mozzarella,phô mai mozzarella,12,0
+quế,quế,22,0
+rau câu dẻo,rau câu dẻo,5,0
+rau cải,rau cải,15,0
+rau cải ngọt,rau cải ngọt,10,0
+rau cải xanh,rau cải xanh,6,0
+rau cải đắng,rau cải đắng,5,0
+rau cần,rau cần,14,0
+rau cần nước,rau cần nước,7,0
+rau dền,rau dền,13,0
+rau dền đỏ,rau dền đỏ,6,0
+rau húng,rau húng,6,0
+rau húng quế,rau húng quế,15,0
+rau muống,rau muống,57,0
+rau muống bào,rau muống bào,10,0
+rau muống chẻ,rau muống chẻ,5,0
+rau muống cọng,rau muống cọng,6,0
+rau má,rau má,24,0
+rau mùi ta,rau mùi ta,12,0
+rau mùi tàu,rau mùi tàu,6,0
+rau mùng tơi,rau mùng tơi,5,0
+rau mồng tơi,rau mồng tơi,23,0
+rau ngò gai,rau ngò gai,8,0
+rau ngót,rau ngót,15,0
+rau ngổ,rau ngổ,12,0
+rau nhút,rau nhút,6,0
+rau om,rau om,10,0
+rau quế,rau quế,9,0
+rau răm,rau răm,118,0
+rau sống các loại,rau sống các loại,5,0
+rau sống ăn kèm,rau sống ăn kèm,14,0
+rau thì là,rau thì là,20,0
+rau thơm,rau thơm,81,0
+rau thơm các loại,rau thơm các loại,13,0
+rau tần ô,rau tần ô,11,0
+rau ôm,rau ôm,10,0
+rau ăn kèm,rau ăn kèm,8,0
+rau đay,rau đay,10,0
+rau đắng,rau đắng,6,0
+riềng,riềng,25,0
+rong biển,rong biển,20,0
+rong biển khô,rong biển khô,10,0
+rosemary,rosemary,5,0
+răm,răm,7,0
+rượu,rượu,10,0
+rượu mai quế lộ,rượu mai quế lộ,5,0
+rượu nấu ăn,rượu nấu ăn,6,0
+rượu trắng,rượu trắng,23,0
+rễ ngò,rễ ngò,6,0
+sa tế,sa tế,32,0
+sa tế tôm,sa tế tôm,6,0
+sandwich,sandwich,9,0
+su,su,36,0
+su hào,su hào,25,0
+sò lông,sò lông,5,0
+sò điệp,sò điệp,5,0
+sườn chay,sườn chay,6,0
+sườn heo,sườn heo,7,0
+sườn non,sườn non,12,0
+sườn non chay,sườn non chay,12,0
+sả,sả,236,0
+sả bào,sả bào,8,0
+sả cây,sả cây,14,0
+sấu,sấu,11,0
+sắn,sắn,10,0
+sốt cà chua,sốt cà chua,9,0
+sốt mayonaise,sốt mayonaise,10,0
+sốt mayonnaise,sốt mayonnaise,16,0
+sốt mè rang,sốt mè rang,10,0
+sốt teriyaki,sốt teriyaki,5,0
+sữa,sữa,11,0
+sữa bột,sữa bột,13,0
+sữa chua,sữa chua,11,0
+sữa chua không đường,sữa chua không đường,15,0
+sữa tươi,sữa tươi,148,0
+sữa tươi có đường,sữa tươi có đường,8,0
+sữa đặc,sữa đặc,78,0
+tai heo,tai heo,8,0
+tai mộc nhĩ,tai mộc nhĩ,8,0
+tai nấm hương,tai nấm hương,8,0
+tai nấm mèo,tai nấm mèo,21,0
+thanh cua,thanh cua,7,0
+thì là,thì là,42,0
+thìa là,thìa là,14,0
+thơm,thơm,90,0
+thảo quả,thảo quả,11,0
+thịt ba chỉ,thịt ba chỉ,111,0
+thịt bò,thịt bò,50,0
+thịt bò xay,thịt bò xay,6,0
+thịt băm,thịt băm,26,0
+thịt bằm,thịt bằm,16,0
+thịt gà,thịt gà,25,0
+thịt heo,thịt heo,32,0
+thịt heo xay,thịt heo xay,30,0
+thịt lợn xay,thịt lợn xay,5,0
+thịt nướng,thịt nướng,5,0
+thịt nạc,thịt nạc,12,0
+thịt nạc dăm,thịt nạc dăm,7,0
+thịt nạc vai,thịt nạc vai,9,0
+thịt nạc xay,thịt nạc xay,22,0
+thịt quay,thịt quay,7,0
+thịt vai xay,thịt vai xay,6,0
+thịt xay,thịt xay,86,0
+thịt đùi,thịt đùi,9,0
+thịt ức gà,thịt ức gà,7,0
+tim heo,tim heo,27,0
+tinh chất vani,tinh chất vani,7,0
+tiêu,tiêu,922,1
+tiêu bắc,tiêu bắc,6,0
+tiêu bột,tiêu bột,9,0
+tiêu sọ,tiêu sọ,5,0
+tiêu trắng,tiêu trắng,9,0
+tiêu xanh,tiêu xanh,28,0
+tiêu đen,tiêu đen,23,0
+trứng bắc thảo,trứng bắc thảo,6,0
+trứng cút,trứng cút,40,0
+trứng gà,trứng gà,417,0
+trứng gà ta,trứng gà ta,24,0
+trứng luộc,trứng luộc,5,0
+trứng muối,trứng muối,7,0
+trứng vịt,trứng vịt,23,0
+tàu hủ ky,tàu hủ ky,5,0
+táo,táo,17,0
+táo đỏ,táo đỏ,29,0
+táo đỏ khô,táo đỏ khô,6,0
+tép khô,tép khô,8,0
+tía tô,tía tô,21,0
+tóp mỡ,tóp mỡ,26,0
+tôm,tôm,143,0
+tôm bóc nõn,tôm bóc nõn,8,0
+tôm bóc vỏ,tôm bóc vỏ,8,0
+tôm càng xanh,tôm càng xanh,9,0
+tôm khô,tôm khô,42,0
+tôm nõn,tôm nõn,16,0
+tôm sú,tôm sú,25,0
+tôm thẻ,tôm thẻ,12,0
+tôm tươi,tôm tươi,40,0
+tương,tương,5,0
+tương bần,tương bần,5,0
+tương cà,tương cà,54,0
+tương cà chua,tương cà chua,5,0
+tương hột,tương hột,6,0
+tương ớt,tương ớt,164,0
+tương ớt hàn quốc,tương ớt hàn quốc,13,0
+tần ô,tần ô,8,0
+tắc,tắc,35,0
+tỏi,tỏi,830,0
+tỏi cô đơn,tỏi cô đơn,10,0
+tỏi khô,tỏi khô,19,0
+tỏi phi,tỏi phi,66,0
+tỏi ớt,tỏi ớt,17,0
+vani,vani,23,0
+vanilla,vanilla,10,0
+vịt,vịt,14,0
+vịt quay,vịt quay,8,0
+vừng rang,vừng rang,9,0
+wasabi,wasabi,9,0
+whipping cream,whipping cream,36,0
+xoài,xoài,25,0
+xoài chín,xoài chín,8,0
+xà lách,xà lách,104,0
+xúc xích,xúc xích,48,0
+xương bò,xương bò,6,0
+xương gà,xương gà,14,0
+xương heo,xương heo,37,0
+xương ống,xương ống,10,0
+xương ống heo,xương ống heo,9,0
+xả,xả,23,0
+yến mạch,yến mạch,11,0
+óc chó,óc chó,6,0
+óc đậu,óc đậu,9,0
+ăn cơm đường,ăn cơm đường,5,0
+đinh hương,đinh hương,6,0
+đu đủ,đu đủ,8,0
+đu đủ xanh,đu đủ xanh,6,0
+đuôi bò,đuôi bò,5,0
+đuôi heo,đuôi heo,9,0
+đá lạnh,đá lạnh,6,0
+đùi gà,đùi gà,31,0
+đùi gà góc tư,đùi gà góc tư,16,0
+đùi tỏi gà,đùi tỏi gà,6,0
+đùi ếch,đùi ếch,5,0
+đường,đường,1093,1
+đường bột,đường bột,16,0
+đường cát,đường cát,37,0
+đường cát trắng,đường cát trắng,9,0
+đường mía thô,đường mía thô,12,0
+đường nâu,đường nâu,36,0
+đường phèn,đường phèn,71,0
+đường thốt nốt,đường thốt nốt,22,0
+đường trắng,đường trắng,11,0
+đường vàng,đường vàng,19,0
+đầu hành,đầu hành,14,0
+đầu hành lá,đầu hành lá,14,0
+đậu,đậu,16,0
+đậu bắp,đậu bắp,35,0
+đậu cô ve,đậu cô ve,12,0
+đậu hà lan,đậu hà lan,11,0
+đậu hũ,đậu hũ,69,0
+đậu hũ chiên,đậu hũ chiên,19,0
+đậu hũ non,đậu hũ non,9,0
+đậu hũ trắng,đậu hũ trắng,5,0
+đậu hủ,đậu hủ,12,0
+đậu hủ chiên,đậu hủ chiên,8,0
+đậu phộng,đậu phộng,32,0
+đậu phộng rang,đậu phộng rang,74,0
+đậu phộng rang vàng,đậu phộng rang vàng,5,0
+đậu que,đậu que,15,0
+đậu trắng,đậu trắng,9,0
+đậu xanh,đậu xanh,11,0
+đậu đen,đậu đen,14,0
+đậu đỏ,đậu đỏ,7,0
+ếch,ếch,11,0
+ớt,ớt,404,0
+ớt bột,ớt bột,56,0
+ớt bột hàn quốc,ớt bột hàn quốc,12,0
+ớt cay,ớt cay,19,0
+ớt chuông,ớt chuông,42,0
+ớt chuông vàng,ớt chuông vàng,20,0
+ớt chuông xanh,ớt chuông xanh,6,0
+ớt chuông đỏ,ớt chuông đỏ,23,0
+ớt hiểm,ớt hiểm,47,0
+ớt khô,ớt khô,9,0
+ớt sa tế,ớt sa tế,8,0
+ớt sừng,ớt sừng,86,0
+ớt sừng đỏ,ớt sừng đỏ,5,0
+ớt trái,ớt trái,15,0
+ớt xanh,ớt xanh,11,0
+ớt đỏ,ớt đỏ,18,0
+ức gà,ức gà,47,0

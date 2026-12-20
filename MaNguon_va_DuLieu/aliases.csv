@@ -1,0 +1,24 @@
+# aliases.csv - moi dong: bien_the,chuan   (dong bat dau bang # la ghi chu)
+# Chi gop nhung cap ma MOT thu duy nhat co hai ten goi. KHONG gop 'A' voi 'A + them tu' neu la thu khac nhau.
+#
+# --- Tu dong nghia ro rang ---
+đậu phụ,đậu hũ
+rau mùi,ngò
+thịt ba rọi,thịt ba chỉ
+ba rọi,thịt ba chỉ
+# --- Gop co dieu kien (ghi ro gia dinh trong bao cao) ---
+# 'trứng' trong cong thuc Viet thuong la trung ga
+trứng,trứng gà
+# 'ớt tươi' la 'ớt' o dang tuoi
+ớt tươi,ớt
+bún tươi,bún
+# 'cật', 'tim' dung rieng thuong la cat heo, tim heo (gia dinh; xoa 2 dong nay neu khong dong y)
+cật,cật heo
+tim,tim heo
+# kỉ/kỷ chi la hai cach viet cung mot tu
+kỉ tử,kỷ tử
+# Gop cac cap trung ten (phat hien tu analyze_graph, phien ban v4)
+mắm,nước mắm
+dưa chuột,dưa leo
+rau xà lách,xà lách
+sữa tươi không đường,sữa tươi

@@ -1,0 +1,85 @@
+{
+  "recipes": 3872,
+  "nodes": 6446,
+  "edges": 78601,
+  "pairs_cooccurring": 82845,
+  "pairs_dropped_npmi_nonpositive": 4244,
+  "density": 0.00378,
+  "connected_components": 24,
+  "giant_component_nodes": 6356,
+  "isolated_nodes": 0,
+  "avg_degree": 24.39,
+  "median_degree": 11.0,
+  "max_degree": 2172,
+  "avg_clustering": 0.8082,
+  "transitivity": 0.0631,
+  "degree_assortativity": -0.257,
+  "diameter_giant_hops": 5,
+  "avg_path_length_giant_hops": 2.544,
+  "nodes_in_one_recipe": 4709,
+  "nodes_in_one_recipe_share": 0.7305,
+  "nodes_in_5plus_recipes": 712,
+  "edges_cooc_1": 66639,
+  "edges_cooc_1_share": 0.8478,
+  "edges_cooc_lt3_share": 0.9219,
+  "edges_cooc_ge3": 6142,
+  "edges_between_two_single_recipe_nodes": 5039,
+  "top_degree": [
+    [
+      "đường",
+      2172
+    ],
+    [
+      "muối",
+      2041
+    ],
+    [
+      "tiêu",
+      1825
+    ],
+    [
+      "tỏi",
+      1691
+    ],
+    [
+      "hành lá",
+      1461
+    ],
+    [
+      "nước mắm",
+      1446
+    ],
+    [
+      "dầu ăn",
+      1338
+    ],
+    [
+      "hành tây",
+      1299
+    ],
+    [
+      "nước",
+      1252
+    ],
+    [
+      "hạt nêm",
+      1217
+    ]
+  ],
+  "core_nodes_in_full_network": 652,
+  "core_edges_in_full_network": 21939,
+  "core": {
+    "nodes": 652,
+    "edges": 5697,
+    "density": 0.02684,
+    "connected_components": 1,
+    "avg_degree": 17.48,
+    "median_degree": 7.5,
+    "max_degree": 322,
+    "avg_clustering": 0.6506,
+    "diameter_giant_hops": 5,
+    "avg_path_length_giant_hops": 2.263,
+    "degree_assortativity": -0.51
+  },
+  "rule": "nut: moi nguyen lieu khac nhau; canh: dong xuat hien >= 1 cong thuc va NPMI > 0"
+}
